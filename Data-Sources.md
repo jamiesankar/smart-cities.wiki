@@ -33,7 +33,7 @@ Stage 1 focus
 
 **Available Finance & Credit** insurance and capital raising ratings
 
-* City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
+**Standards Use** City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
 
 Stage 2 focus
 
@@ -48,7 +48,6 @@ Stage 3 focus
 **Safety:**  Emergency services communications and data access to cost-effectively improve response times and lower avoidable deaths, reported crime level per population, accidental and intentional deaths in homes, workplaces, transport, number of death resulting from suicide, drugs, poverty, rule of law, prison population and levels of re-offending
 
 **Culture & Arts** indigenous recognition and participation; the number of art galleries, theatres, music venues, festivals, schools
-**Safety:** 
 
 Example city-level reports, rankings
 
