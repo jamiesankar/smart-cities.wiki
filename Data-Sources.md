@@ -65,9 +65,11 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 ***
 
-Example city-level reports, rankings
+Example city-level datasets, reports, rankings
 
-* [efuas_v1_041119.xlsx](https://github.com/jamiesankar/smart-cities/files/8455946/efuas_v1_041119.xlsx)
+*[e01978a4-en.xlsx](ECD Regions and Cities at a Glance 2020 - © OECD 2020)
+* [efuas_v1_041119.xlsx](FUA Cities data)
+* [Urban_Population_at_Mid-Year_by_Country,_2000-2050_(thousands).xlsx](https://github.com/jamiesankar/smart-cities/files/8456084/Urban_Population_at_Mid-Year_by_Country._2000-2050_.thousands.xlsx)
 * [20211021-SCO-BreakdownRankings-byranking 2 col.pdf](https://github.com/jamiesankar/smart-cities/files/8455952/20211021-SCO-BreakdownRankings-byranking.2.col.pdf)
 * [methodology_nutshell_-smartcity2021.pdf](https://github.com/jamiesankar/smart-cities/files/8455953/methodology_nutshell_-smartcity2021.pdf)
 * [Urban_Population_at_Mid-Year_by_Country,_2000-2050_(thousands).xlsx](https://github.com/jamiesankar/smart-cities/files/8455968/Urban_Population_at_Mid-Year_by_Country._2000-2050_.thousands.xlsx)
@@ -75,3 +77,4 @@ Example city-level reports, rankings
 * [The Economist: Safe City indicators] (https://safecities.economist.com/safe-cities-index-2019/)
 * [GaWC city attractiveness to multinationals - bi-yearly report] (https://www.lboro.ac.uk/gawc/world2020.html)
 * [Cities in Motion](https://citiesinmotion.iese.edu/indicecim/)
+* [SDG_Indicators_for_Municipalities_2020.pdf](https://github.com/jamiesankar/smart-cities/files/8456085/SDG_Indicators_for_Municipalities_2020.pdf)
