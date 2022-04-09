@@ -40,7 +40,16 @@ Present the data in three forms
 - Provide transparency of the data model by hosting all raw data, metadata and processing into github
 
 **Outputs**
-- Live microsite
-- Webinars
-- Reports
-
+**Annual refresh of Data**
+• Baseline city characteristics(rarely change year-to-year)
+• Review of dataset sources to explore new ones toa dd(new ones do pop up)
+• Continuous program to acquire data automatically in real time (and test current API, WFS, WMS) 
+• Overlay of data to agreed city related theme for year
+**Gather, analyse, interpret data**
+• seek targeted use cases across six continents, partnering with OGC, OASC, IMD, national organisations and others to complement work
+**Present insights in a series of webinars via IEC website**
+**Publish reports**
+• Two-page “state of smart sustainable cities” communique on IEC website covering strategic headwinds – megatrend impacts on cities and city transformational progress – trends, issues, opportunities
+• Two page “Smart City standards impact and gap analysis” for internal use
+**End of year review**
+**Following year planning cycle**
