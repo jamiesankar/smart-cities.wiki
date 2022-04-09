@@ -1,13 +1,16 @@
+# Eligibility
 Many datasets share national metrics, difficult to find city level metrics, to be eligible it must be 
 
 1. Web-accessible API/endpoint - Does the data have a web endpoint live?
 2. Time/Date - Does the data have temporal/timestamps?
 3. Location - Does the data have a spatial reference (coordinates, address, name of location)
 
-**Modelling**
+# Modeling
 [SC_Data-Mapping.pdf](https://github.com/jamiesankar/smart-cities/files/8455959/SC_Data-Mapping.pdf)
 
-**National** “index” of country readiness to harness and adopt Smart City Investment with subsequent layers of data covering
+## National“index” of country readiness 
+to allow cities to harness and adopt Smart City Investment with subsequent layers of data covering
+
 * Economic: GDP, population growth, the attractiveness of investment, ability to tax citizens for public services, urban productivity and income inequality
 * Demographics: Population change, access to knowledge workers, net skilled migration
 * Infrastructure – affordable readiness of electric, gas, water, transport, 5G mobile and fixed-line fibre telecommunications coverage, data management, cyber security capability and capacity
@@ -17,13 +20,13 @@ Many datasets share national metrics, difficult to find city level metrics, to b
 
 * [smart-city-map.xlsx](https://github.com/jamiesankar/smart-cities/files/8455960/smart-city-map.xlsx)
 
-**City**
+## City metrics
 
-Stage 1 focus
+### Stage 1 focus
 
 **Geographical & Demographics Posture:** unique challenges that are exposed to the city location, unique opportunities and strengths (city land size, terrain, population size & density, distance to next city)
 
-** Major Infrastructure:** air, train, seaport access, telecommunications, data centres, electrical grid, water, waste mgmt. health (hospitals and specialised services e.g. MRIs, cancer treatment, vaccine production), centralised city-data intelligent operating centres
+**Major Infrastructure:** air, train, seaport access, telecommunications, data centres, electrical grid, water, waste mgmt. health (hospitals and specialised services e.g. MRIs, cancer treatment, vaccine production), centralised city-data intelligent operating centres
 
 **Productivity:** Affordable “15-30 minutes travel to anywhere in a city or city zone” private and public transport, low-cost water, sanitation, electricity and telecommunications services to the entire population including business
 
@@ -35,19 +38,21 @@ Stage 1 focus
 
 **Standards Use** City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
 
-Stage 2 focus
+### Stage 2 focus
 
 **Environmental & Ecological Management** use of smart energy grids, level of GHG emissions and use of offsets, use of renewable and recycled resources; waste management; environmental protections, environmental regeneration programs (activities and level of investment, expected impact/returns)
 
 **City Resilience** key industry diversity and supply chain reliance and security, proactive emergency planning and risk mitigation services, reactive emergency services
 
-Stage 3 focus
+### Stage 3 focus
 
 **Health & Wellbeing:** health systems (hospitals, GPs, specialist services (e.g. mental health, radiology, vaccine production)) national healthcare program, holiday and sick leave entitlements, citizen quality of life indicators, air pollution indicators, water quality, sanitation 
 
 **Safety:**  Emergency services communications and data access to cost-effectively improve response times and lower avoidable deaths, reported crime level per population, accidental and intentional deaths in homes, workplaces, transport, number of death resulting from suicide, drugs, poverty, rule of law, prison population and levels of re-offending
 
 **Culture & Arts** indigenous recognition and participation; the number of art galleries, theatres, music venues, festivals, schools
+
+***
 
 Example city-level reports, rankings
 
