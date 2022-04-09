@@ -11,12 +11,12 @@ Many datasets share national metrics, difficult to find city level metrics, to b
 ## National“index” of country readiness 
 to allow cities to harness and adopt Smart City Investment with subsequent layers of data covering
 
-* Economic: GDP, population growth, the attractiveness of investment, ability to tax citizens for public services, urban productivity and income inequality
-* Demographics: Population change, access to knowledge workers, net skilled migration
-* Infrastructure – affordable readiness of electric, gas, water, transport, 5G mobile and fixed-line fibre telecommunications coverage, data management, cyber security capability and capacity
-* Governance: Political Stability, Strong Governance 
-* Standards Adoption -  ISO adoption and compliance standards to set the strategy and plans, coordination of citizens, private industry and government - % Adoption of Country Standards (see appendix 1 as an example list, needs ISO/IEC input)
-* UN SDG - % National targets met https://sdg-tracker.org/ 
+**Economic:** GDP, population growth, the attractiveness of investment, ability to tax citizens for public services, urban productivity and income inequality
+**Demographics:** Population change, access to knowledge workers, net skilled migration
+**Infrastructure:** affordable readiness of electric, gas, water, transport, 5G mobile and fixed-line fibre telecommunications coverage, data management, cyber security capability and capacity
+**Governance:** Political Stability, Strong Governance 
+**Standards Adoption:**  ISO adoption and compliance standards to set the strategy and plans, coordination of citizens, private industry and government - % Adoption of Country Standards (see appendix 1 as an example list, needs ISO/IEC input)
+**UN SDG 2030 Performance** % National targets met https://sdg-tracker.org/ 
 
 * [smart-city-map.xlsx](https://github.com/jamiesankar/smart-cities/files/8455960/smart-city-map.xlsx)
 
