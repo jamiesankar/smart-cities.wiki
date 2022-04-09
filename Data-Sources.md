@@ -1,3 +1,9 @@
+Many datasets share national metrics, difficult to find city level metrics, to be eligible it must be 
+
+1. Web-accessible API/endpoint - Does the data have a web endpoint live?
+2. Time/Date - Does the data have temporal/timestamps?
+3. Location - Does the data have spatial reference (coordinates, address, name of location)
+
 **Modelling**
 [SC_Data-Mapping.pdf](https://github.com/jamiesankar/smart-cities/files/8455959/SC_Data-Mapping.pdf)
 
