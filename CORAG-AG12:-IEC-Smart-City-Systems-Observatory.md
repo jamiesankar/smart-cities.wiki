@@ -5,8 +5,11 @@ To track the progress of cities as they transform to become digitally smarter an
 
 **Sources of information:**
 
-**Primary data sources: **surveys to 4 distinct groups (City Mayors, City Finance and Risk Officers, Smart City Leaders, Smart City Standards community)
-Secondary data sources: UN, World Bank, OECD datasets, a plethora of smart city reports
+**Primary data sources: **
+surveys to 4 distinct groups (City Mayors, City Finance and Risk Officers, Smart City Leaders, Smart City Standards community)
+
+**Secondary data sources: **
+UN, World Bank, OECD datasets, a plethora of smart city reports
 
 **Challenge:**
 
