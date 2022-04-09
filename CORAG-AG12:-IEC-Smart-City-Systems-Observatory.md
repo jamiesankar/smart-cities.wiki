@@ -11,20 +11,20 @@ Secondary data sources: UN, World Bank, OECD datasets, a plethora of smart city 
 
 1. City tracking
 
-Many datasets are national, we do not have city level details though we could extrapolate common data for national context
-City reports are not consistent, not often in English, not machine readable, some offer details behind data calculations and context, others don’t
+_Many datasets are national, we do not have city level details though we could extrapolate common data for national context_
+_City reports are not consistent, not often in English, not machine readable, some offer details behind data calculations and context, others don’t_
 
 We need to anchor the data to solid credible points such as 
 - City classifications so that we fairly compare cities 
 - UN Sustainability Development Goals
 
-2. We need to bring in digital/new technology transformation lens so that we can showcase emerging and leading trends and practices and the impact on cities and residual impacts
+_2. We need to bring in digital/new technology transformation lens so that we can showcase emerging and leading trends and practices and the impact on cities and residual impacts_
 Determining a suitable formula to denote for example
 
 - Fastest growing improvement
 - Maturity (best equipped and capable)
 
-Proposed Methodology
+**Proposed Methodology**
 
 Finalise city characteristics to collate world cities into classifications
 Identify sources of data to apply to each city
