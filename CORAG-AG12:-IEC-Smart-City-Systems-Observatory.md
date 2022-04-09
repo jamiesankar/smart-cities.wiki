@@ -1,4 +1,4 @@
-Powered by Smart Footprints Pty Ltd and Site Lantern Inc.
+Powered by [Smart Footprints Pty Ltd ](https://www.smartfootprints.com.au/)and [Site Lantern](https://sitelantern.com/)
 
 **Aim: **To track the progress of cities as they transform to become digitally smarter and move to net zero to inform on standards development priorities
 
