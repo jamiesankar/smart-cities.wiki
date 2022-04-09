@@ -67,7 +67,7 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 Example city-level datasets, reports, rankings
 
-*[e01978a4-en.xlsx](ECD Regions and Cities at a Glance 2020 - © OECD 2020)
+* [e01978a4-en.xlsx](ECD Regions and Cities at a Glance 2020 - © OECD 2020)
 * [efuas_v1_041119.xlsx](FUA Cities data)
 * [Urban_Population_at_Mid-Year_by_Country,_2000-2050_(thousands).xlsx](https://github.com/jamiesankar/smart-cities/files/8456084/Urban_Population_at_Mid-Year_by_Country._2000-2050_.thousands.xlsx)
 * [20211021-SCO-BreakdownRankings-byranking 2 col.pdf](https://github.com/jamiesankar/smart-cities/files/8455952/20211021-SCO-BreakdownRankings-byranking.2.col.pdf)
