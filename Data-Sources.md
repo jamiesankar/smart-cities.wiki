@@ -53,11 +53,9 @@ Example city level reports, rankings
 
 * [efuas_v1_041119.xlsx](https://github.com/jamiesankar/smart-cities/files/8455946/efuas_v1_041119.xlsx)
 * [20211021-SCO-BreakdownRankings-byranking 2 col.pdf](https://github.com/jamiesankar/smart-cities/files/8455952/20211021-SCO-BreakdownRankings-byranking.2.col.pdf)
-[methodology_nutshell_-smartcity2021.pdf](https://github.com/jamiesankar/smart-cities/files/8455953/methodology_nutshell_-smartcity2021.pdf)
-[Urban_Population_at_Mid-Year_by_Country,_2000-2050_(thousands).xlsx](https://github.com/jamiesankar/smart-cities/files/8455968/Urban_Population_at_Mid-Year_by_Country._2000-2050_.thousands.xlsx)
-
-[Eden Strategy Institute and ONG&ONG Pte Ltd.top 50 city rankings] (https://www.smartcitygovt.com)
-[The Economist: Safe City indicators] (https://safecities.economist.com/safe-cities-index-2019/)
-
-[GaWC city attractiveness to multinationals - bi-yearly report] (https://www.lboro.ac.uk/gawc/world2020.html)
-[Cities in Motion](https://citiesinmotion.iese.edu/indicecim/)
+* [methodology_nutshell_-smartcity2021.pdf](https://github.com/jamiesankar/smart-cities/files/8455953/methodology_nutshell_-smartcity2021.pdf)
+* [Urban_Population_at_Mid-Year_by_Country,_2000-2050_(thousands).xlsx](https://github.com/jamiesankar/smart-cities/files/8455968/Urban_Population_at_Mid-Year_by_Country._2000-2050_.thousands.xlsx)
+* [Eden Strategy Institute and ONG&ONG Pte Ltd.top 50 city rankings] (https://www.smartcitygovt.com)
+* [The Economist: Safe City indicators] (https://safecities.economist.com/safe-cities-index-2019/)
+* [GaWC city attractiveness to multinationals - bi-yearly report] (https://www.lboro.ac.uk/gawc/world2020.html)
+* [Cities in Motion](https://citiesinmotion.iese.edu/indicecim/)
