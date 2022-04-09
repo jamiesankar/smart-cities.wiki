@@ -20,6 +20,8 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 * [smart-city-map.xlsx](https://github.com/jamiesankar/smart-cities/files/8455960/smart-city-map.xlsx)
 
+***
+
 ## City metrics
 
 ### Stage 1 focus
@@ -38,11 +40,15 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 **Standards Use** City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
 
+***
+
 ### Stage 2 focus
 
 **Environmental & Ecological Management** use of smart energy grids, level of GHG emissions and use of offsets, use of renewable and recycled resources; waste management; environmental protections, environmental regeneration programs (activities and level of investment, expected impact/returns)
 
 **City Resilience** key industry diversity and supply chain reliance and security, proactive emergency planning and risk mitigation services, reactive emergency services
+
+***
 
 ### Stage 3 focus
 
