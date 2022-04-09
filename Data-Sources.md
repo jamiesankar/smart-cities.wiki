@@ -33,11 +33,15 @@ Stage 1 focus
 
 **Available Finance & Credit** insurance and capital raising ratings
 
-* City-level ISO/IEC – % Adoption of City Standards compliance 
+* City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
 
 Stage 2 focus
 
+**Environmental & Ecological Management** use of smart energy grids, level of GHG emissions and use of offsets, use of renewable and recycled resources; waste management; environmental protections, environmental regeneration programs (activities and level of investment, expected impact/returns)
+
 **City Resilience** key industry diversity and supply chain reliance and security, proactive emergency planning and risk mitigation services, reactive emergency services
+
+Stage 3 focus
 
 **Health & Wellbeing:** health systems (hospitals, GPs, specialist services (e.g. mental health, radiology, vaccine production)) national healthcare program, holiday and sick leave entitlements, citizen quality of life indicators, air pollution indicators, water quality, sanitation 
 
@@ -46,10 +50,7 @@ Stage 2 focus
 **Culture & Arts** indigenous recognition and participation; the number of art galleries, theatres, music venues, festivals, schools
 **Safety:** 
 
-**Environmental & Ecological Management** use of smart energy grids, level of GHG emissions and use of offsets, use of renewable and recycled resources; waste management; environmental protections, environmental regeneration programs (activities and level of investment, expected impact/returns)
-
- 
-Example city level reports, rankings
+Example city-level reports, rankings
 
 * [efuas_v1_041119.xlsx](https://github.com/jamiesankar/smart-cities/files/8455946/efuas_v1_041119.xlsx)
 * [20211021-SCO-BreakdownRankings-byranking 2 col.pdf](https://github.com/jamiesankar/smart-cities/files/8455952/20211021-SCO-BreakdownRankings-byranking.2.col.pdf)
