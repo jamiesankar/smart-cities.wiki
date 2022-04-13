@@ -33,15 +33,7 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 **Geographical & Demographics Posture:** unique challenges that are exposed to the city location, unique opportunities and strengths (city land size, terrain, population size & density, distance to next city)
 
-**Major Infrastructure:** air, train, seaport access, telecommunications, data centres, electrical grid, water, waste mgmt. health (hospitals and specialised services e.g. MRIs, cancer treatment, vaccine production), centralised city-data intelligent operating centres
 
-**Productivity:** Affordable “15-30 minutes travel to anywhere in a city or city zone” private and public transport, low-cost water, sanitation, electricity and telecommunications services to the entire population including business
-
-**Digital Transformation investments** smart energy grids, smart autonomous motorways, digital twin planning, commercial drone use, circular economy support, tax incentives for collaborative smart city developments, government planning cooperation, alignment and collaboration, number of smart city strategies in flight (past, present, emerging, level of technology research investment per GDP, number and % skilled workers (local and migrant), use of multifunctional street poles, smart waste collection and road condition monitoring integration, suitable privacy controlled data sharing environments at council level, use of new IoT, cloud and analytics platforms, number of smart "healthy" buildings, EV charging stations, cyber-security controls (NIST or other audit compliance)
-
-**Integration/Interconnectedness:** Operational cost reduction through service and technology integration across government service delivery
-
-**Available Finance & Credit** insurance and capital raising ratings
 
 **Standards Use** City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
 
@@ -55,7 +47,17 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 ***
 
-### Stage 3 focus
+### Future focus areas
+
+**Major Infrastructure:** air, train, seaport access, telecommunications, data centres, electrical grid, water, waste mgmt. health (hospitals and specialised services e.g. MRIs, cancer treatment, vaccine production), centralised city-data intelligent operating centres
+
+**Productivity:** Affordable “15-30 minutes travel to anywhere in a city or city zone” private and public transport, low-cost water, sanitation, electricity and telecommunications services to the entire population including business
+
+**Digital Transformation investments** smart energy grids, smart autonomous motorways, digital twin planning, commercial drone use, circular economy support, tax incentives for collaborative smart city developments, government planning cooperation, alignment and collaboration, number of smart city strategies in flight (past, present, emerging, level of technology research investment per GDP, number and % skilled workers (local and migrant), use of multifunctional street poles, smart waste collection and road condition monitoring integration, suitable privacy controlled data sharing environments at council level, use of new IoT, cloud and analytics platforms, number of smart "healthy" buildings, EV charging stations, cyber-security controls (NIST or other audit compliance)
+
+**Integration/Interconnectedness:** Operational cost reduction through service and technology integration across government service delivery
+
+**Available Finance & Credit** insurance and capital raising ratings
 
 **Health & Wellbeing:** health systems (hospitals, GPs, specialist services (e.g. mental health, radiology, vaccine production)) national healthcare program, holiday and sick leave entitlements, citizen quality of life indicators, air pollution indicators, water quality, sanitation 
 
