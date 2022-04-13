@@ -29,17 +29,13 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 ## City metrics
 
-### Stage 1 focus
+### Future focus areas
 
 **Geographical & Demographics Posture:** unique challenges that are exposed to the city location, unique opportunities and strengths (city land size, terrain, population size & density, distance to next city)
 
-**High level insights*** of what is happening on the ground; analyse the survey results through webinars and dialogue
+**High level insights** of what is happening on the ground; analyse the survey results through webinars and dialogue
 
 **Standards Use** City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
-
-***
-
-### Stage 2 focus
 
 **Environmental & Ecological Management** use of smart energy grids, level of GHG emissions and use of offsets, use of renewable and recycled resources; waste management; environmental protections, environmental regeneration programs (activities and level of investment, expected impact/returns)
 
@@ -47,7 +43,7 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 ***
 
-### Future focus areas
+
 
 **Major Infrastructure:** air, train, seaport access, telecommunications, data centres, electrical grid, water, waste mgmt. health (hospitals and specialised services e.g. MRIs, cancer treatment, vaccine production), centralised city-data intelligent operating centres
 
