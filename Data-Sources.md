@@ -33,7 +33,7 @@ to allow cities to harness and adopt Smart City Investment with subsequent layer
 
 **Geographical & Demographics Posture:** unique challenges that are exposed to the city location, unique opportunities and strengths (city land size, terrain, population size & density, distance to next city)
 
-
+**High level insights*** of what is happening on the ground; analyse the survey results through webinars and dialogue
 
 **Standards Use** City-level ISO/IEC – National Committee active participation, % Adoption of National and City level Standards use and audit/compliance
 
